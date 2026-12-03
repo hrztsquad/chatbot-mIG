@@ -91,7 +91,7 @@
     "@mozilla/readability": "^0.6.0",
     "@t3-oss/env-core": "catalog:",
     "ai": "catalog:",
-    "bullmq": "^5.76.4",
+    "bullmq": "^6.7.10",
     "date-fns": "catalog:",
     "date-fns-tz": "catalog:",
     "dot-prop": "catalog:",

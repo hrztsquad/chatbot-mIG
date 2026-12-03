@@ -18,7 +18,7 @@
     "@chatbotx.io/utils": "workspace:*",
     "@t3-oss/env-nextjs": "catalog:",
     "@types/node": "catalog:",
-    "bullmq": "^5.76.4",
+    "bullmq": "^6.7.10",
     "ioredis": "catalog:",
     "zod": "catalog:"
   },
