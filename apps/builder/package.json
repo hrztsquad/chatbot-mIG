@@ -120,7 +120,7 @@
     "date-fns": "catalog:",
     "date-fns-tz": "catalog:",
     "dot-prop": "catalog:",
-    "emoji-picker-react": "^4.19.1",
+    "emoji-picker-react": "^5.1.4",
     "hono": "^4.13.22",
     "html-to-text": "^9.0.5",
     "ky": "catalog:",
