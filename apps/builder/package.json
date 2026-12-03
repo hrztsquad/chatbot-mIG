@@ -137,7 +137,7 @@
     "react": "catalog:",
     "react-day-picker": "9.14.0",
     "react-dom": "catalog:",
-    "react-dropzone": "^15.0.0",
+    "react-dropzone": "^20.2.1",
     "react-hook-form": "catalog:",
     "react-qr-code": "^2.0.21",
     "react-rnd": "^10.5.3",
